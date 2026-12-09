@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    @apply bg-app font-sans text-[14px] leading-[150%] text-body;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-semibold text-ink;
+    line-height: 120%;
+  }
+}
+
+@layer utilities {
+  .tnum {
+    font-variant-numeric: tabular-nums;
+  }
+}
